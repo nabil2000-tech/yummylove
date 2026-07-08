@@ -1,0 +1,3 @@
+export const BACKEND_URL = "https://kxecvnnosezjbpftnczq.supabase.co";
+export const BACKEND_PUBLISHABLE_KEY =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt4ZWN2bm5vc2V6amJwZnRuY3pxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI5MTIyNDksImV4cCI6MjA5ODQ4ODI0OX0.VqivObnVwb-YwMREtl_XjtB40xZNuTFu8CV5lPik4uM";
